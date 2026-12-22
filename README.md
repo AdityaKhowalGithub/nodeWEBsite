@@ -13,6 +13,8 @@ This repo is a plain static website. The source of truth is `site/`.
 
 ## Local preview
 
+Run `bash scripts/film_thumbnails.sh` once to save the two YouTube covers in `site/assets/`. The Pages build does this before upload.
+
 Run a simple static server from the repo root:
 
 ```bash

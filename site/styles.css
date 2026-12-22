@@ -375,14 +375,14 @@ h3 {
   border-right: 0;
 }
 
-/* Keep the play links visible even when YouTube images are blocked. */
+/* Keep the play links visible even when film images are unavailable. */
 .naatyam {
-  background-image: url("https://i.ytimg.com/vi/sp7V2sNG_7g/hqdefault.jpg"),
+  background-image: url("./assets/naatyam.jpg"),
     radial-gradient(ellipse at 60% 0%, #b76c38, #73282a 45%, #25171c);
 }
 
 .parker {
-  background-image: url("https://i.ytimg.com/vi/lrnN79NH0RY/hqdefault.jpg"),
+  background-image: url("./assets/wkmp.jpg"),
     linear-gradient(125deg, #172129 30%, #687a7c 55%, #222e37 56%, #111619);
 }
 
