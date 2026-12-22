@@ -329,3 +329,93 @@ h3 {
     transform: none;
   }
 }
+
+.films {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 2rem 1.5rem;
+}
+
+.films a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.films a:is(:hover, :focus-visible) h2 {
+  color: var(--accent);
+}
+
+.films p {
+  margin: 0.3rem 0 0;
+}
+
+.still {
+  display: flex;
+  align-items: end;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 0.8rem;
+  padding: 0.75rem;
+  background: var(--line) center / cover no-repeat;
+}
+
+.still span {
+  padding: 0.3rem 0.6rem;
+  color: var(--ink);
+  background: rgb(10 12 14 / 88%);
+  font: 500 0.8rem/1.5 "IBM Plex Sans", sans-serif;
+}
+
+.play::before {
+  content: "";
+  display: inline-block;
+  margin-right: 0.5rem;
+  border: 0.32rem solid transparent;
+  border-left: 0.5rem solid var(--accent);
+  border-right: 0;
+}
+
+/* Keep the play links visible even when YouTube images are blocked. */
+.naatyam {
+  background-image: url("https://i.ytimg.com/vi/sp7V2sNG_7g/hqdefault.jpg"),
+    radial-gradient(ellipse at 60% 0%, #b76c38, #73282a 45%, #25171c);
+}
+
+.parker {
+  background-image: url("https://i.ytimg.com/vi/lrnN79NH0RY/hqdefault.jpg"),
+    linear-gradient(125deg, #172129 30%, #687a7c 55%, #222e37 56%, #111619);
+}
+
+.poster {
+  background-image: url("./assets/nothing-to-report.jpg");
+  background-position: center bottom;
+}
+
+.oxygen {
+  position: relative;
+  background-image: radial-gradient(ellipse at top, #24454e, #13232b 75%);
+}
+
+.oxygen::before {
+  content: "O₂";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 400 4.5rem/1 "Source Serif 4", serif;
+  color: #b6d6d9;
+}
+
+.project-media {
+  display: block;
+  width: fit-content;
+  margin-top: 0.9rem;
+  font: 400 0.9rem/1.5 "IBM Plex Sans", sans-serif;
+}
+
+.project-media img {
+  width: auto;
+  height: auto;
+  max-height: 20rem;
+  margin-bottom: 0.4rem;
+}

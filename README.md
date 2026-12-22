@@ -6,6 +6,7 @@ This repo is a plain static website. The source of truth is `site/`.
 
 - `site/index.html` for the homepage
 - `site/projects/index.html` for the projects page
+- `site/videos/index.html` for the film gallery
 - `site/blog/index.html` for the writing index
 - `site/blog/*.html` for article pages
 - `site/styles.css` for the shared styling
