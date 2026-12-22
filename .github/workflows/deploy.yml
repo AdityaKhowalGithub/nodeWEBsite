@@ -19,8 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Bundle film thumbnails
-        run: bash scripts/film_thumbnails.sh
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
